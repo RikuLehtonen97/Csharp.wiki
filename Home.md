@@ -14,6 +14,10 @@ Työasema on toteutettu **VMWare** - Virtuaalikoneen avulla. Siinä on seuraavat
 Käyttöjärjestelmänä on Windows 10 pro 22H2. Asennusmedia löytyy Rasekon Verkosta seuraavasta polusta:
 `\\10.66.0.162\image`
 
+\\10.66.0.162\image Kirjautuminen tehdään käyttäjätunnuksella `fileread` ja salasanaa `Q2werty`.
+
+Virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nimellä, esim. `RikuL`
+
 ## Sovellukset
 
 Sovellus | Käyttötarkoitus | Latausosoite
