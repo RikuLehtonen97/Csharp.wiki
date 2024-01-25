@@ -6,7 +6,7 @@ Huonona puolena on se, että ohjelmat pitää kääntää erikseen eri käyttöj
 
 2000-luvun alussa yleistyi ajatus alustariippumattomuudesta. Ratkaisuksi kehitettiin virtuaalikoneet, kuten VMWare,VirtualBox tai HyperV.Niiden ongelmana taas on se,että virtuaalikoneessa (Guest,virtual machine,VM) on aina koko käyttöjärjestelmä, joka tuhlaa isäntäkoneen (Host) resursseja. Nykyaikaisin ratkaisu on ns. kontainerisaatio, jossa sovellus(application) ja kaikki sen riippuvuudet (dependencies), kuten tulkit pakataan yhdessä käyttöjärjestelmän ytimen kanssa kontiksi. (container). Tärkeimmät konttialustat ovat Docker ja Kubernetes.
 
-## C#
+### C#
 C# on C-kielten perheeseen kuuluva käännettävä ophjelmakieli. se on rakennettu alunperin microsoftin ekosysteemiä ajatellen. Alkuperäisenä ajatuksena on olut luoda perus C-kieltä joustavampi, mutta C++ kieltä yksinkertaisempi ohjelmointikieli kaupallishallinnollisten sovellusten rakentamiseen. Nykuisin kielellä voi tehdä myös pelejä.
 
 Kielellä voi luoda konsolisovelluksia (console application) ja graafisen käyttöliittymän omaavia ohjelmia. Windows-ekosysteemissä käytetään kahta eri työvaälinettä Windows Forms perinteisiin toimistosovelluksiin Windows-alustalle ja Windows Presentation Foundation (WPF) 
