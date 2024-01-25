@@ -26,7 +26,8 @@ Kun luokkaan tai ylipäätänsä C#-ohjelmaan määritellään ominaisuuksia ne 
 
 | Englanti | Suomi | Käyttötarkoitus|
 |---|---|---|
-int | kokonaisluku | numerot ilman desimaaliosaa, esim 5 
+int | kokonaisluku 32bit,mukana etumerkki | numerot ilman desimaaliosaa, esim 5 ,
+long | kokonaisluku 64bit, mukana etumerkki |
 char | kirjain | yksittäinen merkki, esim. "k", huomaa kirjoiitusasun lainausmerkit
 string | Merkkijono | useammasta kirjaimesta koostuva teksti esim "Mika" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim 'mika "kyylä" vainio' suositeltavaa on kutenkin käyttää täysiä lainausmerkkejä "Mika's favorite language is Python"
 bool | totuusarvo | boolean algebran totuusarvot true ( tosi ) tai false ( epätosi )
