@@ -35,4 +35,6 @@ decimal | desimaaliluku | suuri numeerinen tarkkuus max 29 numeroa
 float | perustarkkuuden liukuluku |  max 9 numeroa
 double | kaksoistarkuuden liukuluku | max 17 numeroa
 
-> :bulb:  Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyyppin eteen u-kirjaimen (unsigned, etumerkistön)
+> :bulb:  Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyyppin eteen u-kirjaimen (unsigned, etumerkistön) Tämän eteen voi vielä lisätä n-kirjaimen (native), jolla voidaan saada käyttöjärjestelmän maksimi.
+
+Täydellinen dokumentaatio löytyy: [Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types](Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types)
