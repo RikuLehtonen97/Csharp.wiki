@@ -155,7 +155,7 @@ Muuttujaa voidaan käyttää sen näkyvyysalueella (scope). Näkyvyyttä sääde
 
 Seuraavassa esimerkissä on kuvattu lohkorakenteen `{}` vaikutusta muuttujien näkyvyyteen.
 
-```
+```c#
 using System;
 namespace VariableScope {
   class Ohjelma {
