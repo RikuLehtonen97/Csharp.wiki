@@ -152,3 +152,66 @@ ika = 32;
 ````
 ### Näkyvyys
 Muuttujaa voidaan käyttää sen näkyvyysalueella (scope). Näkyvyyttä säädellään pääasiassa ohjelman lohkorakenteen perusteella (variable scope) sekä erilaisten saantimääreiden (access modifier) avulla. Lisäksi käytettävissä ovat nimiavaruudet (name space) joiden avulla muuttujia voidaan suojata tahattomalta ylikirjoittamiselta. Seuraavissa esimerkissä on tärkeimmät lohkomääritykset ja saantimääreet.
+
+Seuraavassa esimerkissä on kuvattu lohkorakenteen `{}` vaikutusta muuttujien näkyvyyteen.
+
+```
+using System;
+namespace VariableScope {
+  class Ohjelma {
+
+    // class level variable
+    string luokkaMuuttuja = "Voit käyttää minua luokan sisällä";
+
+    public void naytaMuuttujat() {
+
+      // Method level variable
+      string metodiMuuttuja = "Olen olemassa vain tämän metodin sisällä";
+
+      // Variable in block structure (loop)
+      for(int i=0;i<=3;i++) {
+        Console.WriteLine(" Indeksin i arvo on nyt: " + i);
+       	 
+     }
+      Console.WriteLine("luokkaMuuttujan arvo on: " + luokkaMuuttuja);
+      Console.WriteLine("metodiMuuttujan arvo on: " + metodiMuuttuja);
+      Console.WriteLine("indeksimuuttujan arvo on: " + i);
+      
+
+  }
+
+    static void Main(string[] args) {
+
+      // Luodaan luokasta uusi objekti ja kutsutaan 
+      Program ohjelma = new Ohjelma();
+      ohjelma.naytaMuuttujat();
+
+      // Muuttujien käyttäminen johtaa virheeseen
+      // Luokkamuuttujaa ei voi käyttää luomatta objektia eli staattinen metodi Console.Writeline() ei toimi
+      Console.WriteLine("luokkaMuuttujan arvo on: " + luokkaMuuttuja);
+
+      // Ei toimi, koska muuttuja on käytettävissä vain metodin sisällä
+      Console.WriteLine("metodiMuuttujan arvo on: " + metodiMuuttuja);
+      
+      // Ei toimi, koska muuttuja on käytettävissä vain silmukan lohkon sisällä
+      Console.WriteLine("indeksimuuttujan arvo on: " + i);
+      
+
+      Console.ReadLine();
+    }
+  }
+}
+``` 
+
+Usein halutaan erikseen vaikuttaa muuttujien näkyvyyteen saantimääreiden (access modifier) avulla. Niitä voidaan käyttää sekä muuttujien että metodien kanssa. Seuraavassa taulukossa ovat tärkeimmät saantimääreet:
+
+
+Määre | Muuttujan käyttöalue
+-- | --
+public | Muuttujaa voidaan käyttää kaikkialla
+private | Muuttujaa voidaan käyttää vain saman luokan sisällä
+protected | Muuttuja on käytettävissä vain luokan tai luokan perillisen sisältä
+internal | Muuttuja on käytettävissä saman assemblyn (.exe) sisällä.
+
+Esim. voimme määritellä kaikkialla käytettävissä olevan muuttujan seuraavasti: `public string etunimi = "Jonne"`
+
